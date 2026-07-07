@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todos</title>
+</head>
+<body>
+    <form action="/todos" method="POST">
+        <input type="text" name="text">
+        <button>add</button>
+    </form><br>
+
+    <ul>
+        <% todos.forEach((todo) => { %>
+            <li>
+                <input type="checkbox" name="completed" <%= todo.completed ? 'checked' : '' %>>
+                <span><%= todo.text %></span>
+            </li>
+       <% }) %>
+    </ul>
+</body>
+</html>

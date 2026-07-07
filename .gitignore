@@ -1,0 +1,23 @@
+# Зависимости (самая тяжелая папка, её нельзя пушить)
+node_modules/
+jspm_packages/
+
+# Секретные переменные окружения (ваш порт и ключи)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Логи ошибок
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Логи вашей операционной системы
+.DS_Store
+Thumbs.db
+
+# Если вы не хотите пушить саму базу данных (опционально)
+# db/todos.json
